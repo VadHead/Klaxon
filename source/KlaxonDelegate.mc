@@ -2,20 +2,26 @@ import Toybox.Attention;
 import Toybox.WatchUi;
 import Toybox.Application;
 
-/**
- * Handles user input (tap) and plays an audible tone on each tap.
- * Also toggles the view's color inversion.
- */
-class KlaxonDelegate extends WatchUi.InputDelegate {
+class KlaxonDelegate extends WatchUi.BehaviorDelegate {
 
     var view as KlaxonView;
 
     function initialize(v as KlaxonView) {
-        InputDelegate.initialize();
+        BehaviorDelegate.initialize();
         view = v;
     }
 
-    // Called when the user taps the screen
+    function onMenu(){
+        var menu = new WatchUi.Menu2({:title=> WatchUi.loadResource(Rez.Strings.TonesTitle) + ": " + Properties.getValue("Tone")});
+        menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone1), "", 1, {}));
+        menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone2), "", 2, {}));
+        menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone3), "", 3, {}));
+        menu.setFocus(Properties.getValue("Tone") - 1);
+
+        WatchUi.pushView(menu, new KlaxonMenuDelegate(), WatchUi.SLIDE_IMMEDIATE);
+        return true;
+    }
+
     function onTap(position) {
         view.startRing(900);
 
@@ -25,7 +31,7 @@ class KlaxonDelegate extends WatchUi.InputDelegate {
             try {
                 toneId = Properties.getValue("Tone");
             } catch(e) {}
-
+            
             var toneProfile;
             if (toneId == 2) {
                 toneProfile = getToneProfile2();
@@ -38,9 +44,9 @@ class KlaxonDelegate extends WatchUi.InputDelegate {
             Attention.playTone({:toneProfile=>toneProfile});
         }
         
-    
         return true;
     }
+ 
 }
 
 function getToneProfile1() {

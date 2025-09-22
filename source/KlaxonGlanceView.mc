@@ -14,7 +14,6 @@ class KlaxonGlanceView extends WatchUi.GlanceView {
     }
 
     function onShow() as Void {
-        // Prefer small horn for glance; fall back to full-size if missing
         try {
             hornBitmap = WatchUi.loadResource(Rez.Drawables.HornSmall);
         } catch(e) {
@@ -26,9 +25,6 @@ class KlaxonGlanceView extends WatchUi.GlanceView {
         var w = dc.getWidth();
         var h = dc.getHeight();
 
-        // Do not clear or force a background; allow system theme to render tile background
-
-        // Draw horn icon centered
         if (hornBitmap != null) {
             var bw = hornBitmap.getWidth();
             var bh = hornBitmap.getHeight();

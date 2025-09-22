@@ -1,7 +1,7 @@
 <strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
     <string id="AppName">Klaxon</string>
     <string id="AppVersionTitle">Version</string>
-    <string id="TonesTitle">Choose tone</string>
+    <string id="TonesTitle">Set tone</string>
     <string id="Tone1">Tone 1</string>
     <string id="Tone2">Tone 2</string>
     <string id="Tone3">Tone 3</string>
