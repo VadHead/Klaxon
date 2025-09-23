@@ -11,6 +11,7 @@
         </iq:products>
         <iq:permissions/>
         <iq:languages>
+            <iq:language>eng</iq:language>
             <iq:language>ukr</iq:language>
         </iq:languages>
         <iq:barrels/>

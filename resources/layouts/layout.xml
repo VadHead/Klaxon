@@ -1,4 +1,0 @@
-<layout id="MainLayout" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
-    <!-- Glance view: only centered text; icon drawn via code where supported -->
-    <label id="id_hint" x="center" y="55%" text="BEEP" />
-</layout>

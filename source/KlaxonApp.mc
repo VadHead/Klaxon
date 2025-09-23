@@ -4,15 +4,11 @@ import Toybox.WatchUi;
 
 class KlaxonApp extends Application.AppBase {
 
-    var glanceView as KlaxonGlanceView?;
-
     function initialize() {
         AppBase.initialize();
-        glanceView = null;
     }
 
     function onStart(state as Dictionary?) as Void {
-        try { glanceView = new KlaxonGlanceView(); } catch(e) { glanceView = null; }
     }
 
     function onStop(state as Dictionary?) as Void {

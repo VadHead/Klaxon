@@ -5,8 +5,5 @@
                 <listEntry value="2">@Strings.Tone2</listEntry>
                 <listEntry value="3">@Strings.Tone3</listEntry>
             </settingConfig >
-    </setting>  
-     <setting propertyKey="@Properties.appVersion" title="@Strings.AppVersionTitle">
-        <settingConfig type="alphaNumeric" readonly="true" />
-    </setting>  
+    </setting>
 </settings>

@@ -1,6 +1,7 @@
 import Toybox.Attention;
 import Toybox.WatchUi;
 import Toybox.Application;
+import Toybox.Application.Properties;
 
 class KlaxonDelegate extends WatchUi.BehaviorDelegate {
 
@@ -49,50 +50,31 @@ class KlaxonDelegate extends WatchUi.BehaviorDelegate {
  
 }
 
-function getToneProfile1() {
+// Optimized tone profile generation with reduced code duplication
+function createTonePattern(freq1, freq2, freq3) {
     return [
-        new Attention.ToneProfile(3000,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(5000,50),
-        new Attention.ToneProfile(10,100),
-        new Attention.ToneProfile(3000,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(5000,50),
-        new Attention.ToneProfile(10,100),
-        new Attention.ToneProfile(3000,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(5000,100),
+        new Attention.ToneProfile(freq1, 50),
+        new Attention.ToneProfile(freq2, 50),
+        new Attention.ToneProfile(freq3, 50),
+        new Attention.ToneProfile(10, 100),
+        new Attention.ToneProfile(freq1, 50),
+        new Attention.ToneProfile(freq2, 50),
+        new Attention.ToneProfile(freq3, 50),
+        new Attention.ToneProfile(10, 100),
+        new Attention.ToneProfile(freq1, 50),
+        new Attention.ToneProfile(freq2, 50),
+        new Attention.ToneProfile(freq3, 100),
     ];
+}
+
+function getToneProfile1() {
+    return createTonePattern(3000, 4000, 5000);
 }
 
 function getToneProfile2() {
-    return [
-        new Attention.ToneProfile(2000,50),
-        new Attention.ToneProfile(3000,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(10,100),
-        new Attention.ToneProfile(2000,50),
-        new Attention.ToneProfile(3000,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(10,100),
-        new Attention.ToneProfile(2000,50),
-        new Attention.ToneProfile(3000,50),
-        new Attention.ToneProfile(4000,100),
-    ];
+    return createTonePattern(2000, 3000, 4000);
 }
 
 function getToneProfile3() {
-    return [
-        new Attention.ToneProfile(3500,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(4500,50),
-        new Attention.ToneProfile(10,100),
-        new Attention.ToneProfile(3500,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(4500,50),
-        new Attention.ToneProfile(10,100),
-        new Attention.ToneProfile(3500,50),
-        new Attention.ToneProfile(4000,50),
-        new Attention.ToneProfile(4500,100),
-    ];
+    return createTonePattern(3500, 4000, 4500);
 }
