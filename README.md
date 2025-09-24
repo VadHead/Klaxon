@@ -4,10 +4,10 @@ A simple and effective bike horn application for Garmin Edge cycling computers t
 
 ## Features
 
-- **Three Tone Patterns**: Choose from three different horn sound patterns
+- **Six Tone Patterns**: Choose from six different horn sound patterns
 - **Visual Feedback**: Animated button with color changes during horn activation
 - **Glance View Support**: Quick access from the glance view
-- **Multi-language Support**: Available in English and Ukrainian
+- **Multi-language Support**: Available in 36 languages
 - **Optimized Performance**: Lightweight and efficient code structure
 
 ## Supported Devices
@@ -58,8 +58,11 @@ A simple and effective bike horn application for Garmin Edge cycling computers t
 ### Tone Patterns
 
 - **Tone 1**: High-pitched ascending pattern (3000-4000-5000 Hz)
-- **Tone 2**: Mid-range ascending pattern (2000-3000-4000 Hz)  
+- **Tone 2**: Mid-range ascending pattern (2000-3000-4000 Hz)
 - **Tone 3**: High-pitched tight pattern (3500-4000-4500 Hz)
+- **Tone 4**: Extended high-pitched pattern (3000-3500-4000-4500 Hz)
+- **Tone 5**: Low to high sweep pattern (1500-2500-3500-4500 Hz)
+- **Tone 6**: Rapid alert pattern (4000-4500-4000-4500 Hz)
 
 ### Settings
 
@@ -104,8 +107,8 @@ Klaxon/
 │   │   ├── horn_small.png     # Small horn icon for glance view
 │   │   └── launcher_icon.svg  # App launcher icon
 │   ├── strings/
-│   │   ├── strings.xml        # English strings
-│   │   └── ukr/strings.xml    # Ukrainian strings
+│   │   ├── strings.xml        # Default English strings
+│   └── resources-<locale>/strings/strings.xml  # Localized strings (36 languages)
 │   └── settings/
 │       ├── settings.xml       # Settings UI definition
 │       └── properties.xml     # Default property values
@@ -162,6 +165,11 @@ monkeyc -t -o bin/test.prg -m manifest.xml source/*.mc
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Changelog
+
+### Version 0.2.0
+- Added three additional tone patterns (Tones 4-6)
+- Expanded multi-language support to 36 languages
+- Updated string resources for all locales
 
 ### Version 0.1.0
 - Initial release

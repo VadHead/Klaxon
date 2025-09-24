@@ -19,7 +19,7 @@ class KlaxonApp extends Application.AppBase {
         var delegate = new KlaxonDelegate(view);
         return [ view, delegate ];
     }
-
+    
     function getGlanceView()  {
         return [new KlaxonGlanceView()];
     }
