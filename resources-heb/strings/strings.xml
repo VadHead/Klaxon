@@ -1,0 +1,7 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">צופר</string>
+    <string id="TonesTitle">הגדר אות</string>
+    <string id="Tone1">אות 1</string>
+    <string id="Tone2">אות 2</string>
+    <string id="Tone3">אות 3</string>
+</strings>

@@ -1,0 +1,7 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Klaksonas</string>
+    <string id="TonesTitle">Nustatyti signalą</string>
+    <string id="Tone1">Signalas 1</string>
+    <string id="Tone2">Signalas 2</string>
+    <string id="Tone3">Signalas 3</string>
+</strings>

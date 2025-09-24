@@ -1,0 +1,7 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Klakson</string>
+    <string id="TonesTitle">Postavi signal</string>
+    <string id="Tone1">Signal 1</string>
+    <string id="Tone2">Signal 2</string>
+    <string id="Tone3">Signal 3</string>
+</strings>

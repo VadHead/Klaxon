@@ -1,0 +1,7 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Kürt</string>
+    <string id="TonesTitle">Jelzés beállítása</string>
+    <string id="Tone1">Jelzés 1</string>
+    <string id="Tone2">Jelzés 2</string>
+    <string id="Tone3">Jelzés 3</string>
+</strings>

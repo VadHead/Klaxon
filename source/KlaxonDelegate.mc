@@ -2,6 +2,7 @@ import Toybox.Attention;
 import Toybox.WatchUi;
 import Toybox.Application;
 import Toybox.Application.Properties;
+import Toybox.Lang;
 
 class KlaxonDelegate extends WatchUi.BehaviorDelegate {
 
