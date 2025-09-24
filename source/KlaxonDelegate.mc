@@ -18,6 +18,9 @@ class KlaxonDelegate extends WatchUi.BehaviorDelegate {
         menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone1), "", 1, {}));
         menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone2), "", 2, {}));
         menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone3), "", 3, {}));
+        menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone4), "", 4, {}));
+        menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone5), "", 5, {}));
+        menu.addItem(new MenuItem(WatchUi.loadResource(Rez.Strings.Tone6), "", 6, {}));
         menu.setFocus(Properties.getValue("Tone") - 1);
 
         WatchUi.pushView(menu, new KlaxonMenuDelegate(), WatchUi.SLIDE_IMMEDIATE);
@@ -47,6 +50,12 @@ class KlaxonDelegate extends WatchUi.BehaviorDelegate {
                 toneProfile = getToneProfile2();
             } else if (toneId == 3) {
                 toneProfile = getToneProfile3();
+            } else if (toneId == 4) {
+                toneProfile = getToneProfile4();
+            } else if (toneId == 5) {
+                toneProfile = getToneProfile5();
+            } else if (toneId == 6) {
+                toneProfile = getToneProfile6();
             } else {
                 toneProfile = getToneProfile1();
             }
@@ -77,13 +86,26 @@ function createTonePattern(freq1, freq2, freq3) {
 }
 
 function getToneProfile1() {
-    return createTonePattern(3000, 4000, 5000);
+    return createTonePattern(3500, 4000, 4500);
 }
 
 function getToneProfile2() {
-    return createTonePattern(2000, 3000, 4000);
+    return createTonePattern(3000, 4000, 5000);
 }
 
 function getToneProfile3() {
-    return createTonePattern(3500, 4000, 4500);
+    return createTonePattern(2000, 3000, 4000);
+}
+
+function getToneProfile4() {
+    return createTonePattern(1000, 2000, 3000);
+}
+
+
+function getToneProfile5() {
+    return createTonePattern(500, 700, 800);
+}
+
+function getToneProfile6() {
+    return createTonePattern(200, 500, 700);
 }

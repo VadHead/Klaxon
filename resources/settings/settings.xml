@@ -4,6 +4,9 @@
                 <listEntry value="1">@Strings.Tone1</listEntry>
                 <listEntry value="2">@Strings.Tone2</listEntry>
                 <listEntry value="3">@Strings.Tone3</listEntry>
+                <listEntry value="4">@Strings.Tone4</listEntry>
+                <listEntry value="5">@Strings.Tone5</listEntry>
+                <listEntry value="6">@Strings.Tone6</listEntry>
             </settingConfig >
     </setting>
 </settings>
