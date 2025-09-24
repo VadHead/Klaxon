@@ -25,6 +25,14 @@ class KlaxonDelegate extends WatchUi.BehaviorDelegate {
     }
 
     function onTap(position) {
+        return playTone();
+    }
+
+    function onSelect() {
+       return playTone();
+    }
+
+     function playTone() {
         view.startRing(900);
 
         if (Attention has :ToneProfile)

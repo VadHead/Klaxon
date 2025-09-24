@@ -33,6 +33,7 @@ class KlaxonGlanceView extends WatchUi.GlanceView {
             dc.drawBitmap(xIcon, yIcon, hornBitmap);
         }
     }
+    
 
     function onHide() as Void {
         hornBitmap = null;
