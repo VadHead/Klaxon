@@ -12,17 +12,17 @@ A simple and effective bike horn application for Garmin Edge cycling computers t
 
 ## Supported Devices
 
-- Garmin Edge 1030 Bontrager
-- Garmin Edge 1030 Plus
-- Garmin Edge 1040
-- Garmin Edge 830
-- Garmin Edge 840
+- Garmin Fenix 7 and newer
+- Garmin ForeFunner 
+- Garmin Venu 3 and newer
+- Garmin Edge MTB/Explore 2
+- Garmin Edge 540/840/1040 and newer
 
 ## Installation
 
 ### Prerequisites
 
-- Garmin Connect IQ SDK 4.0 or later
+- Garmin Connect IQ SDK 3.2 or later
 - Compatible Garmin Edge device
 - Garmin Express or Garmin Connect Mobile app
 
@@ -51,7 +51,7 @@ A simple and effective bike horn application for Garmin Edge cycling computers t
 
 ### Basic Operation
 
-1. **Activate Horn**: Tap anywhere on the screen to sound the horn
+1. **Activate Horn**: Tap anywhere on the screen to sound the horn or press Menu
 2. **Change Tone**: Press the menu button to select from three different tone patterns
 3. **Visual Feedback**: The button changes color (blue to red) when the horn is active
 
@@ -118,7 +118,7 @@ Klaxon/
 
 ### Requirements
 
-- Connect IQ SDK 4.0+
+- Connect IQ SDK 3.2+
 - Visual Studio Code with Connect IQ extension (recommended)
 - Garmin device or simulator for testing
 
