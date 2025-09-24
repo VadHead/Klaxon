@@ -1,4 +1,7 @@
 <?xml version="1.0"?>
+<!-- Klaxon Bike Horn App -->
+<!-- Author: Vadim Alekseyev -->
+<!-- License: MIT License - see LICENSE file -->
 <iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
     <iq:application id="81a5077e-0a96-414d-86f9-193877aa8612" type="widget" name="@Strings.AppName" entry="KlaxonApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
         <iq:products>
