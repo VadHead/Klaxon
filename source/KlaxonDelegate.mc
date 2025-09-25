@@ -86,26 +86,25 @@ function createTonePattern(freq1, freq2, freq3) {
 }
 
 function getToneProfile1() {
-    return createTonePattern(3500, 4000, 4500);
-}
-
-function getToneProfile2() {
     return createTonePattern(3000, 4000, 5000);
 }
 
-function getToneProfile3() {
+function getToneProfile2() {
     return createTonePattern(2000, 3000, 4000);
 }
 
-function getToneProfile4() {
+function getToneProfile3() {
     return createTonePattern(1000, 2000, 3000);
 }
 
+function getToneProfile4() {
+    return createTonePattern(800, 1500, 2000);
+}
 
 function getToneProfile5() {
-    return createTonePattern(500, 700, 800);
+    return createTonePattern(1000, 1500, 1000);
 }
 
 function getToneProfile6() {
-    return createTonePattern(200, 500, 700);
+    return createTonePattern(2000, 2500, 2000);
 }
