@@ -36,35 +36,40 @@ class KlaxonDelegate extends WatchUi.BehaviorDelegate {
     }
 
      function playTone() {
-        view.startRing(900);
-
-        if (Attention has :ToneProfile)
-        {
-            var toneId = 1;
-            try {
-                toneId = Properties.getValue("Tone");
-            } catch(e) {}
-            
-            var toneProfile;
-            if (toneId == 2) {
-                toneProfile = getToneProfile2();
-            } else if (toneId == 3) {
-                toneProfile = getToneProfile3();
-            } else if (toneId == 4) {
-                toneProfile = getToneProfile4();
-            } else if (toneId == 5) {
-                toneProfile = getToneProfile5();
-            } else if (toneId == 6) {
-                toneProfile = getToneProfile6();
-            } else {
-                toneProfile = getToneProfile1();
-            }
-
-            Attention.playTone({:toneProfile=>toneProfile});
-        }
-        
-        return true;
-    }
+         view.startRing(900);
+ 
+         if (Attention has :ToneProfile)
+         {
+             var toneId = 1;
+             try {
+                 toneId = Properties.getValue("Tone");
+             } catch(e) {}
+ 
+             var toneProfile;
+             if (toneId == 2) {
+                 toneProfile = getToneProfile2();
+             } else if (toneId == 3) {
+                 toneProfile = getToneProfile3();
+             } else if (toneId == 4) {
+                 toneProfile = getToneProfile4();
+             } else if (toneId == 5) {
+                 toneProfile = getToneProfile5();
+             } else if (toneId == 6) {
+                 toneProfile = getToneProfile6();
+             } else {
+                 toneProfile = getToneProfile1();
+             }
+ 
+             Attention.playTone({:toneProfile=>toneProfile});
+         } else {
+             // Fallback for devices without custom tone support
+             Attention.playTone({:tone=>Attention.TONE_LOUD_BEEP});
+             Attention.playTone({:tone=>Attention.TONE_LOUD_BEEP});
+             Attention.playTone({:tone=>Attention.TONE_LOUD_BEEP});
+         }
+ 
+         return true;
+     }
  
 }
 

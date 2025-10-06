@@ -16,13 +16,13 @@ A simple and effective bike horn application for Garmin Edge cycling computers t
 - Garmin ForeFunner 
 - Garmin Venu 3 and newer
 - Garmin Edge MTB/Explore 2
-- Garmin Edge 540/840/1040 and newer
+- Garmin Edge 540/830/840/1040 and newer
 
 ## Installation
 
 ### Prerequisites
 
-- Garmin Connect IQ SDK 3.2 or later
+- Garmin Connect IQ SDK 3.0 or later
 - Compatible Garmin Edge device
 - Garmin Express or Garmin Connect Mobile app
 
@@ -165,6 +165,11 @@ monkeyc -t -o bin/test.prg -m manifest.xml source/*.mc
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Changelog
+
+### Version 0.3.0
+- Added fallback tone for devices without custom ToneProfile support (fixes no sound on Edge 850)
+- Added support for Edge 830 (changed app type to watch-app, lowered minApiLevel to 3.0.0)
+- Updated supported devices list to include Edge 830
 
 ### Version 0.2.0
 - Added three additional tone patterns (Tones 4-6)
