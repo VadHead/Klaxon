@@ -12,11 +12,12 @@ A simple and effective bike horn application for Garmin Edge cycling computers t
 
 ## Supported Devices
 
-- Garmin Fenix 7 and newer
-- Garmin ForeFunner 
-- Garmin Venu 3 and newer
-- Garmin Edge MTB/Explore 2
-- Garmin Edge 540/830/840/1040 and newer
+- Garmin Edge 540
+- Garmin Edge 830
+- Garmin Edge 840
+- Garmin Edge 1040
+- Garmin Edge Explore 2
+- Garmin Edge MTB
 
 ## Installation
 
@@ -165,6 +166,10 @@ monkeyc -t -o bin/test.prg -m manifest.xml source/*.mc
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Changelog
+
+### Version 0.4.0
+- Updated device support to focus exclusively on Garmin Edge series devices (540, 830, 840, 1040, Explore 2, MTB)
+- Removed compatibility with Fenix, Forerunner, and Venu devices for optimized performance
 
 ### Version 0.3.0
 - Added fallback tone for devices without custom ToneProfile support (fixes no sound on Edge 850)
