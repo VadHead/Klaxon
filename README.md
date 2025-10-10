@@ -169,7 +169,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### Version 0.4.0
 - Updated device support to focus exclusively on Garmin Edge series devices (540, 830, 840, 1040, Explore 2, MTB)
-- Removed compatibility with Fenix, Forerunner, and Venu devices for optimized performance
+- Removed compatibility with Fenix, Forerunner, and Venu devices due to the low volume of the ring
 
 ### Version 0.3.0
 - Added fallback tone for devices without custom ToneProfile support (fixes no sound on Edge 850)
