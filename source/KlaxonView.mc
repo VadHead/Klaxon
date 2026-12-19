@@ -33,9 +33,7 @@ class KlaxonView extends WatchUi.View {
         var radius = ((w < h) ? w : h) / 3;
         var cx = w/2;
         var cy = h/2;
-        var fillColor = isRinging 
-            ? Graphics.createColor(255, 255, 160, 160) 
-            : Graphics.createColor(160, 210, 255, 255);
+        var fillColor = getFillColor();
         dc.setColor(fillColor, Graphics.COLOR_WHITE);
         dc.fillCircle(cx, cy, radius - 2);
         dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_WHITE);
@@ -52,6 +50,19 @@ class KlaxonView extends WatchUi.View {
 
     function onHide() as Void {
         hornBitmap = null;
+    }
+
+    // Graphics.createColor (RGBA with alpha) isn't present on all firmware
+    // versions (e.g. Edge 1030 Plus on older firmware throws "Symbol Not
+    // Found Error: createColor"). Fall back to plain color constants when
+    // unavailable, same pattern already used for Attention.ToneProfile below.
+    function getFillColor() {
+        if (Graphics has :createColor) {
+            return isRinging
+                ? Graphics.createColor(255, 255, 160, 160)
+                : Graphics.createColor(160, 210, 255, 255);
+        }
+        return isRinging ? Graphics.COLOR_RED : Graphics.COLOR_BLUE;
     }
 
     function startRing(durationMs as Lang.Number) as Void {
